@@ -1,4 +1,27 @@
-/*
-  Переменные для вашего проекта
-  и их переопределение под различные устройства
-*/
+:root {
+  --main-font: 'IBM Plex Mono', monospace;
+  --main-font-size: 18px;
+  --main-line-height: 23.4px;
+  --main-gap: 10px;
+  --section-gap: 50px;
+  --content-vertical-padding: 40px;
+
+  --bg-image: url(../images/cover-image-dark.png);
+  --bg-color: #000028;
+  --accent-color: #ff0070;
+  --header-title-color: #db00ff;
+  --title-decor-color: #000028;
+  --section-title-color: #ff0070;
+  --text-color: #f1b2ce;
+  --menu-color: #ff0070;
+  --menu-hover-color: rgb(255 0 112 / 0.4);
+  --decorated-zone-color: #ff0070;
+}
+
+@media (width >= 768px) {
+  :root {
+    --main-gap: 20px;
+    --section-gap: 80px;
+    --content-vertical-padding: 60px;
+  }
+}
